@@ -1,275 +1,36 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-11-27T14:32:24+09:00",
- "updatedAt": "14:32",
+ "generatedAt": "2026-11-30T12:11:56+09:00",
+ "updatedAt": "12:11",
  "days": {
-  "2026-11-23": {
-   "swapLabel": null,
-   "changes": [
-    {
-     "period": 1,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "기지",
-      "teacher": "박O"
-     },
-     "after": {
-      "subject": "기지",
-      "teacher": "이O"
-     }
-    },
-    {
-     "period": 1,
-     "grade": 3,
-     "cls": 3,
-     "before": {
-      "subject": "윤사",
-      "teacher": "김O"
-     },
-     "after": {
-      "subject": "윤사",
-      "teacher": "서O"
-     }
-    },
-    {
-     "period": 2,
-     "grade": 1,
-     "cls": 3,
-     "before": {
-      "subject": "공국",
-      "teacher": "서O"
-     },
-     "after": {
-      "subject": "공국",
-      "teacher": "이O"
-     }
-    },
-    {
-     "period": 2,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "문학",
-      "teacher": "권O"
-     },
-     "after": {
-      "subject": "미적",
-      "teacher": "이O"
-     }
-    },
-    {
-     "period": 3,
-     "grade": 1,
-     "cls": 3,
-     "before": {
-      "subject": "공국",
-      "teacher": "이O"
-     },
-     "after": {
-      "subject": "공국",
-      "teacher": "서O"
-     }
-    },
-    {
-     "period": 3,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "기지",
-      "teacher": "박O"
-     },
-     "after": {
-      "subject": "기지",
-      "teacher": "양O"
-     }
-    },
-    {
-     "period": 5,
-     "grade": 1,
-     "cls": 1,
-     "before": {
-      "subject": "통사",
-      "teacher": "안O"
-     },
-     "after": {
-      "subject": "과탐",
-      "teacher": "이O"
-     }
-    },
-    {
-     "period": 5,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "미적",
-      "teacher": "이O"
-     },
-     "after": {
-      "subject": "문학",
-      "teacher": "권O"
-     }
-    },
-    {
-     "period": 5,
-     "grade": 3,
-     "cls": 8,
-     "before": {
-      "subject": "사문",
-      "teacher": "김O"
-     },
-     "after": {
-      "subject": "사문",
-      "teacher": "정O"
-     }
-    },
-    {
-     "period": 7,
-     "grade": 1,
-     "cls": 1,
-     "before": {
-      "subject": "과탐",
-      "teacher": "이O"
-     },
-     "after": {
-      "subject": "통사",
-      "teacher": "안O"
-     }
-    },
-    {
-     "period": 7,
-     "grade": 3,
-     "cls": 8,
-     "before": {
-      "subject": "사문",
-      "teacher": "김O"
-     },
-     "after": {
-      "subject": "사문",
-      "teacher": "박O"
-     }
-    }
-   ],
-   "label": "11월 23일(월)"
-  },
-  "2026-11-24": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "11월 24일(화)"
-  },
-  "2026-11-25": {
-   "swapLabel": null,
-   "changes": [
-    {
-     "period": 3,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "기지",
-      "teacher": "박O"
-     },
-     "after": {
-      "subject": "기지",
-      "teacher": "강O"
-     }
-    }
-   ],
-   "label": "11월 25일(수)"
-  },
-  "2026-11-26": {
-   "swapLabel": null,
-   "changes": [
-    {
-     "period": 3,
-     "grade": 1,
-     "cls": 3,
-     "before": {
-      "subject": "통사",
-      "teacher": "최O"
-     },
-     "after": {
-      "subject": "공국",
-      "teacher": "이O"
-     }
-    },
-    {
-     "period": 5,
-     "grade": 1,
-     "cls": 3,
-     "before": {
-      "subject": "공국",
-      "teacher": "이O"
-     },
-     "after": {
-      "subject": "통사",
-      "teacher": "최O"
-     }
-    },
-    {
-     "period": 6,
-     "grade": 2,
-     "cls": 6,
-     "before": {
-      "subject": "미적",
-      "teacher": "이O"
-     },
-     "after": {
-      "subject": "미적",
-      "teacher": "권O"
-     }
-    },
-    {
-     "period": 7,
-     "grade": 2,
-     "cls": 5,
-     "before": {
-      "subject": "미적",
-      "teacher": "이O"
-     },
-     "after": {
-      "subject": "미적",
-      "teacher": "하O"
-     }
-    }
-   ],
-   "label": "11월 26일(목)"
-  },
-  "2026-11-27": {
-   "swapLabel": null,
-   "changes": [
-    {
-     "period": 2,
-     "grade": 1,
-     "cls": 5,
-     "before": {
-      "subject": "통과",
-      "teacher": "강O"
-     },
-     "after": {
-      "subject": "정보",
-      "teacher": "정O"
-     }
-    },
-    {
-     "period": 7,
-     "grade": 1,
-     "cls": 5,
-     "before": {
-      "subject": "정보",
-      "teacher": "정O"
-     },
-     "after": {
-      "subject": "통과",
-      "teacher": "강O"
-     }
-    }
-   ],
-   "label": "11월 27일(금)"
-  },
   "2026-11-30": {
    "swapLabel": null,
-   "changes": [],
+   "changes": [
+    {
+     "period": 1,
+     "grade": 2,
+     "cls": 4,
+     "before": {
+      "subject": "기지",
+      "teacher": "박O"
+     },
+     "after": {
+      "subject": "기지",
+      "teacher": "김O"
+     }
+    },
+    {
+     "period": 1,
+     "grade": 3,
+     "cls": 2,
+     "before": {
+      "subject": "수탐",
+      "teacher": "김O"
+     },
+     "after": null
+    }
+   ],
    "label": "11월 30일(월)"
   },
   "2026-12-01": {
@@ -291,6 +52,31 @@
    "swapLabel": null,
    "changes": [],
    "label": "12월 4일(금)"
+  },
+  "2026-12-07": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 7일(월)"
+  },
+  "2026-12-08": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 8일(화)"
+  },
+  "2026-12-09": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 9일(수)"
+  },
+  "2026-12-10": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 10일(목)"
+  },
+  "2026-12-11": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 11일(금)"
   }
  }
 }
