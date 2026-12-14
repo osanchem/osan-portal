@@ -1,10 +1,63 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-12-11T21:27:56+09:00",
- "updatedAt": "21:27",
+ "generatedAt": "2026-12-14T18:53:30+09:00",
+ "updatedAt": "18:53",
  "days": {
-  "2026-12-07": {
+  "2026-12-14": {
+   "swapLabel": null,
+   "changes": [
+    {
+     "period": 7,
+     "grade": 1,
+     "cls": 2,
+     "before": {
+      "subject": "창진",
+      "teacher": "서O"
+     },
+     "after": {
+      "subject": "한사",
+      "teacher": "방O"
+     }
+    }
+   ],
+   "label": "12월 14일(월)"
+  },
+  "2026-12-15": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 15일(화)"
+  },
+  "2026-12-16": {
+   "swapLabel": null,
+   "changes": [
+    {
+     "period": 4,
+     "grade": 1,
+     "cls": 2,
+     "before": {
+      "subject": "한사",
+      "teacher": "방O"
+     },
+     "after": {
+      "subject": "창진",
+      "teacher": "서O"
+     }
+    }
+   ],
+   "label": "12월 16일(수)"
+  },
+  "2026-12-17": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 17일(목)"
+  },
+  "2026-12-18": {
+   "swapLabel": null,
+   "changes": [],
+   "label": "12월 18일(금)"
+  },
+  "2026-12-21": {
    "swapLabel": null,
    "changes": [
     {
@@ -47,52 +100,27 @@
      }
     }
    ],
-   "label": "12월 7일(월)"
+   "label": "12월 21일(월)"
   },
-  "2026-12-08": {
+  "2026-12-22": {
    "swapLabel": null,
    "changes": [],
-   "label": "12월 8일(화)"
+   "label": "12월 22일(화)"
   },
-  "2026-12-09": {
+  "2026-12-23": {
    "swapLabel": null,
    "changes": [],
-   "label": "12월 9일(수)"
+   "label": "12월 23일(수)"
   },
-  "2026-12-10": {
+  "2026-12-24": {
    "swapLabel": null,
    "changes": [],
-   "label": "12월 10일(목)"
+   "label": "12월 24일(목)"
   },
-  "2026-12-11": {
+  "2026-12-25": {
    "swapLabel": null,
    "changes": [],
-   "label": "12월 11일(금)"
-  },
-  "2026-12-14": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 14일(월)"
-  },
-  "2026-12-15": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 15일(화)"
-  },
-  "2026-12-16": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 16일(수)"
-  },
-  "2026-12-17": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 17일(목)"
-  },
-  "2026-12-18": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 18일(금)"
+   "label": "12월 25일(금)"
   }
  }
 }
