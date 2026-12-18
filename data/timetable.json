@@ -1,8 +1,8 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-12-18T10:16:51+09:00",
- "updatedAt": "10:16",
+ "generatedAt": "2026-12-18T11:53:16+09:00",
+ "updatedAt": "11:53",
  "days": {
   "2026-12-14": {
    "swapLabel": null,
@@ -56,31 +56,6 @@
    "swapLabel": null,
    "changes": [],
    "label": "12월 18일(금)"
-  },
-  "2026-12-21": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 21일(월)"
-  },
-  "2026-12-22": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 22일(화)"
-  },
-  "2026-12-23": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 23일(수)"
-  },
-  "2026-12-24": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 24일(목)"
-  },
-  "2026-12-25": {
-   "swapLabel": null,
-   "changes": [],
-   "label": "12월 25일(금)"
   }
  }
 }
