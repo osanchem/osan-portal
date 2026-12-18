@@ -1,8 +1,8 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-12-16T19:24:24+09:00",
- "updatedAt": "19:24",
+ "generatedAt": "2026-12-18T10:16:51+09:00",
+ "updatedAt": "10:16",
  "days": {
   "2026-12-14": {
    "swapLabel": null,
@@ -59,47 +59,7 @@
   },
   "2026-12-21": {
    "swapLabel": null,
-   "changes": [
-    {
-     "period": 1,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "기지",
-      "teacher": "박O"
-     },
-     "after": {
-      "subject": "기지",
-      "teacher": "양O"
-     }
-    },
-    {
-     "period": 2,
-     "grade": 1,
-     "cls": 6,
-     "before": {
-      "subject": "체육",
-      "teacher": "류O"
-     },
-     "after": {
-      "subject": "창진",
-      "teacher": "이O"
-     }
-    },
-    {
-     "period": 3,
-     "grade": 2,
-     "cls": 4,
-     "before": {
-      "subject": "기지",
-      "teacher": "박O"
-     },
-     "after": {
-      "subject": "기지",
-      "teacher": "최O"
-     }
-    }
-   ],
+   "changes": [],
    "label": "12월 21일(월)"
   },
   "2026-12-22": {
