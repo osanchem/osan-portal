@@ -1,12 +1,39 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-12-21T11:50:32+09:00",
- "updatedAt": "11:50",
+ "generatedAt": "2026-12-22T12:05:25+09:00",
+ "updatedAt": "12:05",
  "days": {
   "2026-12-21": {
    "swapLabel": null,
-   "changes": [],
+   "changes": [
+    {
+     "period": 1,
+     "grade": 1,
+     "cls": 2,
+     "before": {
+      "subject": "통과",
+      "teacher": "정O"
+     },
+     "after": {
+      "subject": "창진",
+      "teacher": "서O"
+     }
+    },
+    {
+     "period": 7,
+     "grade": 1,
+     "cls": 2,
+     "before": {
+      "subject": "창진",
+      "teacher": "서O"
+     },
+     "after": {
+      "subject": "통과",
+      "teacher": "정O"
+     }
+    }
+   ],
    "label": "12월 21일(월)"
   },
   "2026-12-22": {
@@ -100,7 +127,7 @@
      },
      "after": {
       "subject": "음미",
-      "teacher": "최O"
+      "teacher": "고O"
      }
     },
     {
@@ -139,7 +166,7 @@
      },
      "after": {
       "subject": "기지",
-      "teacher": "박O"
+      "teacher": "김O"
      }
     },
     {
@@ -176,10 +203,7 @@
       "subject": "창진",
       "teacher": "하O"
      },
-     "after": {
-      "subject": "영독",
-      "teacher": "김O"
-     }
+     "after": null
     },
     {
      "period": 1,
@@ -397,10 +421,7 @@
       "subject": "창진",
       "teacher": "하O"
      },
-     "after": {
-      "subject": "일본",
-      "teacher": "최O"
-     }
+     "after": null
     },
     {
      "period": 2,
