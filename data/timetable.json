@@ -1,8 +1,8 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-12-22T13:32:31+09:00",
- "updatedAt": "13:32",
+ "generatedAt": "2026-12-23T10:59:02+09:00",
+ "updatedAt": "10:59",
  "days": {
   "2026-12-21": {
    "swapLabel": null,
@@ -1547,12 +1547,112 @@
   },
   "2026-12-23": {
    "swapLabel": null,
-   "changes": [],
+   "changes": [
+    {
+     "period": 1,
+     "grade": 2,
+     "cls": 4,
+     "before": {
+      "subject": "미적",
+      "teacher": "이O"
+     },
+     "after": {
+      "subject": "미적",
+      "teacher": "이O"
+     }
+    },
+    {
+     "period": 1,
+     "grade": 3,
+     "cls": 1,
+     "before": {
+      "subject": "미적",
+      "teacher": "이O"
+     },
+     "after": null
+    },
+    {
+     "period": 2,
+     "grade": 1,
+     "cls": 1,
+     "before": {
+      "subject": "공수",
+      "teacher": "고O"
+     },
+     "after": {
+      "subject": "통과",
+      "teacher": "정O"
+     }
+    },
+    {
+     "period": 2,
+     "grade": 2,
+     "cls": 5,
+     "before": {
+      "subject": "미적",
+      "teacher": "이O"
+     },
+     "after": {
+      "subject": "미적",
+      "teacher": "조O"
+     }
+    },
+    {
+     "period": 2,
+     "grade": 3,
+     "cls": 3,
+     "before": {
+      "subject": "물리",
+      "teacher": "조O"
+     },
+     "after": null
+    },
+    {
+     "period": 3,
+     "grade": 1,
+     "cls": 3,
+     "before": {
+      "subject": "공수",
+      "teacher": "고O"
+     },
+     "after": {
+      "subject": "공국",
+      "teacher": "이O"
+     }
+    }
+   ],
    "label": "12월 23일(수)"
   },
   "2026-12-24": {
    "swapLabel": null,
-   "changes": [],
+   "changes": [
+    {
+     "period": 5,
+     "grade": 1,
+     "cls": 3,
+     "before": {
+      "subject": "공국",
+      "teacher": "이O"
+     },
+     "after": {
+      "subject": "공수",
+      "teacher": "고O"
+     }
+    },
+    {
+     "period": 6,
+     "grade": 1,
+     "cls": 1,
+     "before": {
+      "subject": "통과",
+      "teacher": "정O"
+     },
+     "after": {
+      "subject": "공수",
+      "teacher": "고O"
+     }
+    }
+   ],
    "label": "12월 24일(목)"
   },
   "2026-12-25": {
