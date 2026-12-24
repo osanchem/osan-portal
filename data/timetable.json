@@ -1,8 +1,8 @@
 {
  "ok": true,
  "school": "오산고등학교",
- "generatedAt": "2026-12-23T12:46:19+09:00",
- "updatedAt": "12:46",
+ "generatedAt": "2026-12-24T11:17:24+09:00",
+ "updatedAt": "11:17",
  "days": {
   "2026-12-21": {
    "swapLabel": null,
@@ -1573,19 +1573,6 @@
     },
     {
      "period": 2,
-     "grade": 1,
-     "cls": 1,
-     "before": {
-      "subject": "공수",
-      "teacher": "고O"
-     },
-     "after": {
-      "subject": "통과",
-      "teacher": "정O"
-     }
-    },
-    {
-     "period": 2,
      "grade": 2,
      "cls": 5,
      "before": {
@@ -1633,19 +1620,6 @@
      "before": {
       "subject": "공국",
       "teacher": "이O"
-     },
-     "after": {
-      "subject": "공수",
-      "teacher": "고O"
-     }
-    },
-    {
-     "period": 6,
-     "grade": 1,
-     "cls": 1,
-     "before": {
-      "subject": "통과",
-      "teacher": "정O"
      },
      "after": {
       "subject": "공수",
